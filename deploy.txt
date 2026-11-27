@@ -1,0 +1,1 @@
+Deploy this LATIF STUDIO KRK SHIFTS project to Vercel so I have the live web app link, and also build the Android APK (or set up a GitHub Actions workflow to build the APK and give me the exact APK file path/instructions) so I can install it on my Samsung Galaxy A05s and any other Android phone.

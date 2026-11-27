@@ -1,0 +1,577 @@
+# MASTER DEVELOPMENT PROMPT
+## LATIF STUDIO KRK SHIFTS — PREMIUM PHOTOGRAPHY & VIDEOGRAPHY MANAGEMENT SYSTEM
+
+Act as a senior full-stack software engineer, UI/UX designer, database architect, and product developer.
+
+I want you to build and enhance a complete, production-quality mobile-first business management application named:
+
+**LATIF STUDIO KRK SHIFTS**
+
+This is a private internal staff scheduling, photography/videography assignment, equipment tracking, and earnings management system for my photography and videography business.
+
+Do not create a basic demo or static UI. Build a fully functional application with persistent database storage, working forms, calculations, reports, and responsive mobile interfaces.
+
+IMPORTANT: First inspect my existing project, understand its architecture and existing functionality, and then improve it. Preserve useful existing functionality instead of unnecessarily rebuilding everything.
+
+---
+
+# 1. BUSINESS IDENTITY
+
+Business Name: LATIF STUDIO KRK
+
+Business Category: Photography & Videography
+
+Location: Kot Radha Kishen, Pakistan
+
+Owner: Muhammad Latif
+
+Manager: Faheem Latif
+
+Application Name: LATIF STUDIO KRK SHIFTS
+
+Currency: PKR (Pakistani Rupees)
+
+Timezone: Asia/Karachi
+
+Date Format: DD-MM-YYYY
+
+This application is exclusively for the business administrator.
+
+No employee login or public registration is required.
+
+Use the business identity throughout the dashboard, login page, navigation, reports, printable documents, and application branding.
+
+---
+
+# 2. PREMIUM UI/UX DESIGN
+
+The application must look like a premium enterprise software product created by a professional software company.
+
+Design direction:
+- Premium navy blue, platinum white, and subtle silver.
+- Modern professional typography.
+- Beautiful dashboard cards.
+- Smooth transitions and micro-animations.
+- Premium icons.
+- Clean and spacious layouts.
+- Responsive mobile-first design.
+- Professional calendar interface.
+- Elegant data tables.
+- Light mode and dark mode.
+- Excellent usability on Android mobile screens.
+
+Avoid:
+- Cheap-looking gradients.
+- Excessive glassmorphism.
+- Cluttered layouts.
+- Oversized unnecessary components.
+- Generic AI-generated dashboard appearance.
+
+Use a consistent design system throughout the application.
+
+---
+
+# 3. DASHBOARD
+
+Create a professional business dashboard showing:
+
+- Total Employees
+- Active Employees
+- Today's Assignments
+- Upcoming Assignments
+- Monthly Photography Shoots
+- Monthly Videography Shoots
+- Monthly Total Earnings
+- Employee-wise Earnings
+- Camera-wise Shoot Statistics
+- Pending Payments, if payment tracking is enabled.
+
+Provide quick actions:
+
+- Add Employee
+- Assign New Shift
+- View Calendar
+- Add Photography Shoot
+- Add Videography Shoot
+- View Reports
+
+All dashboard figures must be calculated dynamically from database records.
+
+Never use hardcoded sample statistics.
+
+---
+
+# 4. EMPLOYEE MANAGEMENT
+
+Create a complete employee management module.
+
+Employee fields:
+
+- Employee ID (automatically generated)
+- Full Name
+- Phone Number
+- Joining Date
+- Job Role
+- Optional Profile Photo
+- Active / Inactive Status
+- Notes
+
+Features:
+
+- Add Employee
+- Edit Employee
+- View Employee Profile
+- Deactivate Employee
+- Employee Search
+- Employee-wise Assignment History
+- Employee-wise Monthly Earnings
+
+Do not permanently delete employees who already have historical assignments. Preserve their previous records.
+
+---
+
+# 5. SHIFT CALENDAR AND SCHEDULING
+
+Create a professional monthly calendar.
+
+Default shift categories:
+
+- Morning
+- Evening
+- Night
+- Custom
+
+Allow administrator to configure shift timings.
+
+Each date must support multiple employee assignments.
+
+Calendar functionality:
+
+- Monthly view
+- Weekly view
+- Daily view
+- Previous and Next Month
+- Date-wise employee list
+- Color-coded shifts
+- Edit assignments
+- Reschedule assignments
+- Delete assignments
+- Search by employee and date
+
+Show the following information for each assignment:
+
+- Employee Name
+- Duty Date
+- Shift Timing
+- Assignment Type
+- Photography or Videography
+- Camera Used
+- Agreed Rate
+- Assignment Status
+
+Prevent accidental duplicate assignments.
+
+Detect overlapping employee schedules and display a warning.
+
+---
+
+# 6. MOST IMPORTANT: PHOTOGRAPHY & VIDEOGRAPHY SHOOT MANAGEMENT
+
+Add a dedicated service and equipment selection system to every shift assignment.
+
+The administrator must be able to select:
+
+SERVICE TYPE:
+
+1. Photography
+2. Videography
+3. Both Photography & Videography
+
+CAMERA SELECTION:
+
+Photography options:
+
+- Canon 6D Mark II
+- Sony A7 III
+
+Videography options:
+
+- Canon 6D Mark II
+- Sony A7 III + Gimbal
+
+If Both is selected, show separate photography and videography equipment selections and separate rates.
+
+The selected service and camera combination must determine the suggested rate range.
+
+IMPORTANT: The administrator can always manually change the suggested rate.
+
+---
+
+# 7. OFFICIAL STUDIO RATE CARD
+
+Create a separate Rate Card Management section in Settings.
+
+Use the following initial rate configuration.
+
+All amounts are in PKR.
+
+PHOTOGRAPHY:
+
+Canon 6D Mark II:
+Minimum: 3500
+Maximum: 4000
+
+Sony A7 III:
+Minimum: 4500
+Maximum: 7000
+
+VIDEOGRAPHY:
+
+Canon 6D Mark II:
+Minimum: 3500
+Maximum: 4000
+
+Sony A7 III + Gimbal:
+Minimum: 5000
+Maximum: 8000
+
+RATE CALCULATION RULES:
+
+- Display the applicable minimum and maximum rate when equipment is selected.
+- Allow administrator to enter the actual agreed rate.
+- The entered rate must be saved with that specific assignment.
+- Allow rates to be edited in the future.
+- Changing the default rate card must NOT change historical assignment rates.
+- Allow custom rates for special shoots.
+- Do not automatically choose the maximum rate.
+- Never invent a rate outside the configured rate card without admin confirmation.
+
+Example:
+
+Photography + Canon 6D Mark II:
+
+Suggested Rate: PKR 3,500–4,000
+
+Actual Agreed Rate: Admin enters amount.
+
+Photography + Sony A7 III:
+
+Suggested Rate: PKR 4,500–7,000
+
+Actual Agreed Rate: Admin enters amount.
+
+Videography + Canon 6D Mark II:
+
+Suggested Rate: PKR 3,500–4,000
+
+Actual Agreed Rate: Admin enters amount.
+
+Videography + Sony A7 III + Gimbal:
+
+Suggested Rate: PKR 5,000–8,000
+
+Actual Agreed Rate: Admin enters amount.
+
+---
+
+# 8. ASSIGNMENT FORM — DETAILED WORKFLOW
+
+Build an advanced but simple assignment form.
+
+Fields:
+
+A. GENERAL INFORMATION
+
+- Select Date
+- Select Employee
+- Select Shift
+- Select Service Type
+
+B. PHOTOGRAPHY DETAILS
+
+Show only when Photography or Both is selected.
+
+- Select Photography Camera
+- Suggested Rate Range
+- Actual Photography Rate
+
+C. VIDEOGRAPHY DETAILS
+
+Show only when Videography or Both is selected.
+
+- Select Videography Camera
+- Gimbal Included indicator when applicable
+- Suggested Rate Range
+- Actual Videography Rate
+
+D. ADDITIONAL INFORMATION
+
+- Event Name (optional)
+- Client Name (optional)
+- Event Location (optional)
+- Start Time
+- End Time
+- Assignment Notes
+- Assignment Status
+
+E. FINANCIAL SUMMARY
+
+Automatically calculate:
+
+Photography Rate
++ Videography Rate
+= Total Assignment Value
+
+Show a clear financial breakdown.
+
+If Both is selected, save photography and videography as separate service records under the same assignment.
+
+Allow editing without losing previous data.
+
+---
+
+# 9. EARNINGS MANAGEMENT
+
+Create an Earnings section.
+
+Calculate employee-wise earnings based on saved assignments.
+
+Show:
+
+- Total Photography Earnings
+- Total Videography Earnings
+- Combined Earnings
+- Camera-wise Earnings
+- Employee-wise Earnings
+- Daily Earnings
+- Weekly Earnings
+- Monthly Earnings
+- Custom Date Range Earnings
+
+Important distinction:
+
+Assignment rate represents the agreed service value. Do not automatically treat it as employee salary or business profit.
+
+Provide separate optional fields for:
+
+- Employee Payment
+- Payment Status: Pending / Partially Paid / Paid
+- Payment Date
+- Payment Notes
+
+Allow the administrator to record payments separately.
+
+Do not calculate profit unless business expenses and employee costs are explicitly recorded.
+
+---
+
+# 10. EMPLOYEE PROFILE
+
+Every employee should have a detailed profile.
+
+Show:
+
+- Employee Details
+- Total Assigned Shifts
+- Photography Assignments
+- Videography Assignments
+- Canon Shoots
+- Sony Shoots
+- Monthly Earnings
+- Payment History
+- Complete Assignment History
+
+Provide filters by month and date range.
+
+---
+
+# 11. REPORTING SYSTEM
+
+Build professional reports with PDF and Excel/CSV export.
+
+Reports required:
+
+1. Daily Shift Report
+2. Monthly Shift Report
+3. Employee-wise Report
+4. Photography Report
+5. Videography Report
+6. Canon 6D Mark II Report
+7. Sony A7 III Report
+8. Sony + Gimbal Report
+9. Monthly Earnings Report
+10. Payment History Report
+
+Every report should support:
+
+- Start Date
+- End Date
+- Employee Filter
+- Service Type Filter
+- Camera Filter
+- Shift Filter
+
+PDF reports must use LATIF STUDIO KRK branding.
+
+Include:
+
+LATIF STUDIO KRK
+Photography & Videography
+Kot Radha Kishen, Pakistan
+
+Owner: Muhammad Latif
+Manager: Faheem Latif
+
+Display report generation date and PKR currency.
+
+---
+
+# 12. DATABASE ARCHITECTURE
+
+Use a properly structured relational database.
+
+Recommended architecture:
+
+- React + TypeScript
+- Tailwind CSS
+- Supabase PostgreSQL
+- Supabase Authentication
+- IndexedDB for offline storage
+- PWA support for Android installation
+
+Recommended database tables:
+
+1. admins
+2. employees
+3. shifts
+4. assignments
+5. assignment_services
+6. rate_cards
+7. employee_payments
+8. activity_logs
+9. sync_queue
+
+Use UUID identifiers.
+
+Maintain created_at and updated_at timestamps.
+
+Use database relationships and appropriate indexes.
+
+Historical assignments must preserve their saved rates and equipment details.
+
+---
+
+# 13. CLOUD BACKUP AND OFFLINE SUPPORT
+
+The application must support:
+
+- Local database storage
+- Cloud database synchronization
+- Automatic sync when internet becomes available
+- Offline assignment creation and editing
+- Pending synchronization indicator
+- Manual backup
+- Restore backup
+- Conflict detection
+- Safe synchronization without duplicate records
+
+Do not overwrite newer cloud records with stale offline records without conflict resolution.
+
+Implement secure Supabase authentication and Row Level Security.
+
+Only the authorized administrator should have database access.
+
+Never expose Supabase service_role keys in frontend code.
+
+---
+
+# 14. ADMIN SECURITY
+
+Create a secure admin login.
+
+- Email/password authentication
+- Password reset
+- Protected routes
+- Session persistence
+- Logout
+- Admin-only permissions
+
+Do not allow public employee registration.
+
+All business records must be private.
+
+---
+
+# 15. IMPORTANT APPLICATION RULES
+
+1. Multiple employees can be assigned on the same date.
+2. One employee can perform photography, videography, or both.
+3. Different cameras can have different rate ranges.
+4. The actual agreed rate must be stored for every service.
+5. Rates must remain historically accurate.
+6. The administrator can manually override suggested rates.
+7. Employee payment and assignment value must be stored separately.
+8. Deactivated employees must retain their historical records.
+9. Calendar, dashboard, reports and earnings must use the same database.
+10. Every action must work, not just look functional.
+
+---
+
+# 16. FINAL DEVELOPMENT REQUIREMENTS
+
+Work in a structured development process:
+
+PHASE 1:
+Inspect existing project and identify current technology, files and functionality.
+
+PHASE 2:
+Upgrade UI/UX to premium LATIF STUDIO KRK branding.
+
+PHASE 3:
+Implement employee management and calendar.
+
+PHASE 4:
+Implement Photography/Videography service selection and camera-based rate card.
+
+PHASE 5:
+Implement earnings, employee payments and reports.
+
+PHASE 6:
+Implement Supabase authentication, database and offline synchronization.
+
+PHASE 7:
+Test every form, calculation, filter, report, mobile layout and database operation.
+
+Before finishing:
+
+- Run the application.
+- Fix all TypeScript and runtime errors.
+- Test all CRUD operations.
+- Test rate calculations.
+- Test Photography + Videography combined assignments.
+- Test multiple employees on the same date.
+- Test historical rate preservation.
+- Test offline and online behaviour.
+- Test mobile responsiveness.
+- Provide complete setup and deployment instructions.
+
+Build **Latif Studio KRK Shifts** as a fully responsive, installable Progressive Web App (PWA).
+
+Requirements:
+- Must work on desktop, laptop, Android and iOS browsers.
+- Responsive layouts for mobile, tablet and desktop.
+- Installable through browser's Add to Home Screen / Install App feature.
+- App-like experience with standalone display mode.
+- Offline support using IndexedDB and service worker.
+- Secure cloud synchronization through Supabase.
+- Automatic sync when internet connection returns.
+- Consistent interface and data across all devices.
+- Include PWA manifest, app icons, service worker and offline fallback.
+- Deployable to Vercel with HTTPS.
+- Do not build a desktop-only or mobile-only application.
+
+Do not stop after generating the UI.
+
+Build the actual working application.
+
+The final product must feel like a professional enterprise workforce and production management system developed exclusively for LATIF STUDIO KRK.

@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  @apply bg-platinum-50 text-platinum-800 font-sans antialiased;
+  overscroll-behavior-y: none;
+}
+
+html.dark body {
+  @apply bg-navy-950 text-platinum-200;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-silver-300 rounded-full;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  @apply bg-navy-700;
+}
+
+@layer components {
+  .card {
+    @apply bg-white dark:bg-navy-900/80 border border-platinum-200/60 dark:border-navy-800 rounded-2xl shadow-card;
+  }
+  .card-hover {
+    @apply hover:shadow-card-hover hover:border-navy-200 dark:hover:border-navy-700 transition-all duration-200;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition-all duration-150 active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none select-none;
+  }
+  .btn-primary {
+    @apply btn bg-navy-700 hover:bg-navy-600 text-white shadow-card;
+  }
+  .btn-ghost {
+    @apply btn bg-platinum-100 hover:bg-platinum-200 text-platinum-700 dark:bg-navy-800 dark:hover:bg-navy-700 dark:text-platinum-200;
+  }
+  .btn-danger {
+    @apply btn bg-red-600/10 hover:bg-red-600/20 text-red-600 dark:text-red-400;
+  }
+  .input {
+    @apply w-full px-3.5 py-2.5 rounded-xl border border-platinum-200 dark:border-navy-700 bg-white dark:bg-navy-800 text-sm text-platinum-800 dark:text-platinum-100 placeholder:text-platinum-400 focus:outline-none focus:ring-2 focus:ring-navy-400/40 focus:border-navy-400 transition;
+  }
+  .label {
+    @apply block text-xs font-semibold uppercase tracking-wider text-platinum-500 dark:text-silver-400 mb-1.5;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold;
+  }
+  .table-premium {
+    @apply w-full text-sm;
+  }
+  .table-premium thead th {
+    @apply text-left text-[11px] uppercase tracking-wider text-platinum-400 dark:text-silver-400 font-semibold py-3 px-3 border-b border-platinum-200 dark:border-navy-800;
+  }
+  .table-premium tbody td {
+    @apply py-3 px-3 border-b border-platinum-100 dark:border-navy-800/60;
+  }
+  .table-premium tbody tr {
+    @apply hover:bg-platinum-50 dark:hover:bg-navy-800/40 transition-colors;
+  }
+}

@@ -1,0 +1,1 @@
+Read App.txt in this folder and build the complete web app with real-time sync, PWA support so it installs like a mobile app, and Capacitor setup so I can also generate an Android APK.

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">LATIF STUDIO KRK SHIFTS</string>
+    <string name="title_activity_main">LATIF STUDIO KRK SHIFTS</string>
+    <string name="package_name">com.latifstudio.krk.shifts</string>
+    <string name="custom_url_scheme">com.latifstudio.krk.shifts</string>
+</resources>

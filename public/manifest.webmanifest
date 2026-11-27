@@ -1,0 +1,25 @@
+{
+  "short_name": "LSK Shifts",
+  "name": "LATIF STUDIO KRK SHIFTS",
+  "description": "LATIF STUDIO KRK - Photography & Videography Management System",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0a1530",
+  "theme_color": "#12224a",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "categories": ["business", "productivity"]
+}
